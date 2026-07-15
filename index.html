@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Tunanganku ❤️</title>
+    
+    <!-- Google Fonts untuk font estetik & romantis -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========================================= -->
+    <!-- 1. LOADING SCREEN -->
+    <!-- ========================================= -->
+    <div id="loader">
+        <div class="loader-heart">❤️</div>
+        <h2>Loading Love...</h2>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 2. PASSWORD SCREEN -->
+    <!-- ========================================= -->
+    <div id="passwordScreen">
+        <div class="password-box">
+            <h1>🔒</h1>
+            <h2>Only For You ❤️</h2>
+            <p>Sebelum membuka hadiah ini, masukkan password terlebih dahulu ya sayang.</p>
+            <input type="password" id="password" placeholder="Masukkan Password">
+            <button id="loginBtn">Masuk ❤️</button>
+            <small>Hint: Tanggal spesial kita (DDMMYYYY) 😊</small>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 3. HALAMAN AWAL (HERO SECTION) -->
+    <!-- ========================================= -->
+    <div id="website">
+        <div class="background">
+            <div class="moon"></div>
+            <div class="stars"></div>
+            <div class="hearts">
+                <span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+                <span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+            </div>
+            <div class="petals">
+                <span>🌸</span><span>🌸</span><span>🌸</span>
+                <span>🌸</span><span>🌸</span><span>🌸</span>
+            </div>
+        </div>
+
+        <section class="hero fade-in">
+            <span class="subtitle">For My Future Wife ❤️</span>
+            <h1>Happy Birthday</h1>
+            <p>Hari ini bukan hanya perayaan bertambahnya usiamu. Hari ini adalah momen di mana aku bersyukur kepada dunia karena telah menghadirkan kamu di hidupku. I love you.</p>
+            <button id="openBtn">Mulai Perjalanan ❤️</button>
+        </section>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 4. HALAMAN BUKA KADO (FITUR 3) -->
+    <!-- ========================================= -->
+    <div id="giftScreen" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #0f0c29; z-index: 9000; align-items: center; justify-content: center; flex-direction: column; text-align: center;">
+        <h2 style="font-family: 'Great Vibes', cursive; font-size: 3rem; color: #ff4d6d; margin-bottom: 20px;">Ada kado buat kamu...</h2>
+        <!-- Efek kado bergoyang diatur di CSS -->
+        <div id="openGiftBtn" style="font-size: 6rem; cursor: pointer; user-select: none;">🎁</div>
+        <p style="margin-top: 20px; color: #fff; opacity: 0.8;">(Ketuk kadonya untuk membuka!)</p>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 5. HALAMAN MAIN GALLERY & TIMER -->
+    <!-- ========================================= -->
+    <div id="mainGallery" style="display: none; opacity: 0; transition: opacity 1s; position: relative; z-index: 99; min-height: 100vh; padding: 50px 20px; text-align: center;">
+        
+        <h1 style="font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #ff4d6d; margin-bottom: 20px;">
+            Happy Birthday Sayang! 🎂🎉
+        </h1>
+
+        <!-- FITUR 1: LOVE TIMER (PENGHITUNG HARI BERSAMA) -->
+        <div id="timerContainer" style="margin: 20px auto 40px auto; background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; max-width: 400px; backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2);">
+            <h3 style="font-size: 0.9rem; color: #ffb3c1; text-transform: uppercase; letter-spacing: 1px;">Kita sudah bersama selama:</h3>
+            <p id="timerText" style="font-size: 1.2rem; font-weight: bold; color: #fff; margin-top: 10px;">0 Hari, 0 Jam, 0 Menit, 0 Detik</p>
+        </div>
+        
+        <p style="font-family: 'Poppins', sans-serif; font-size: 1rem; max-width: 600px; margin: 0 auto 40px auto; line-height: 1.8; color: #f1f1f1;">
+            Terima kasih ya sudah menjadi versi terbaik dari dirimu dan selalu bertahan di sampingku. Klik foto-foto di bawah ini untuk melihat pesan kecil di setiap ceritanya... ❤️
+        </p>
+
+        <!-- ALBUM FOTO & VIDEO POLAROID (Bisa diklik untuk memunculkan cerita) -->
+        <div class="gallery-wrapper">
+            
+            <!-- Foto 1 -->
+            <div class="photo-container" data-text="Ini pas pertama kali kita jalan bareng. Aku inget banget groginya kayak apa, tapi senyum kamu langsung bikin aku tenang. Gak nyangka sekarang kita udah jadi tunangan! ❤️">
+                <img src="aku.jpg" alt="Kenangan 1">
+            </div>
+
+            <!-- Foto 2 -->
+            <div class="photo-container" data-text="Foto favorit aku sepanjang masa! Kamu cantik banget di sini, dan semenjak hari ini aku makin yakin kalau kamu adalah masa depanku yang sesungguhnya. ✨">
+                <img src="kamu.JPG" alt="Kenangan 2">
+            </div>
+
+            <!-- Foto 3 -->
+            <div class="photo-container" data-text="Momen konyol dan seru-seruan bareng kamu yang gak bakal pernah aku lupain. Terima kasih ya udah selalu nemenin setiap petualanganku dan nerima aku apa adanya. 😍">
+                <img src="kita.jpg" alt="Kenangan 3">
+            </div>
+
+            <!-- Video 1 (Jika ada video, ganti video1.mp4 dengan file videomu) -->
+            <div class="photo-container" data-text="Video singkat ini jadi bukti kalau kita selalu bahagia kalau lagi bareng. Hitung mundur menuju hari bahagia pernikahan kita! 💍">
+                <video src="video.mp4" autoplay loop muted playsinline></video>
+            </div>
+
+        </div>
+
+        <button id="nextToBarcodeBtn" style="margin-top: 50px;">Ada Satu Lagi Buat Kamu 🎁</button>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 6. HALAMAN KLAIM HADIAH / WHATSAPP -->
+    <!-- ========================================= -->
+    <div id="barcodeScreen" style="display: none; opacity: 0; transition: opacity 1s; position: relative; z-index: 100; min-height: 100vh; padding: 20px; align-items: center; justify-content: center;">
+        <div class="barcode-box">
+            <h2>Klaim Hadiahmu! 🎁</h2>
+            <p>Klik tombol di bawah ini untuk klaim hadiah ulang tahun utamamu langsung ke WhatsApp aku ya! ❤️</p>
+            
+            <!-- Silakan ganti nomor WhatsApp kamu di bawah (Gunakan format 62 di depan) -->
+            <a href="https://wa.me/6287868123772?text=Halo%20sayang!%20Aku%20udah%20buka%20website%20hadiahnya.%20Makasih%20banyak%20yaaa%20romantis%20banget%20%E2%9D%A4%EF%B8%8F%20Sekarang%20aku%20mau%20klaim%20hadiahnya%20dong!" target="_blank" class="wa-btn">
+                Kirim Pesan ke Aku 💚
+            </a>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 7. JENDELA POP-UP POP-UP DETAIL FOTO & CERITA -->
+    <!-- ========================================= -->
+    <div id="photoModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <div id="modalMediaContainer"></div>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- 8. AUDIO BACKGROUND MUSIK -->
+    <!-- ========================================= -->
+    <audio id="bgMusic" src="sal.mp3" loop autoplay preload="auto"></audio>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
